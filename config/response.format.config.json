@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "report_title": "Your Communication Report",
+  "response_language": "en",
+
+  "sections": [
+    {
+      "key": "went_well",
+      "label": "What Went Well",
+      "description": "Positive communication patterns observed in this specific conversation. Include any metric findings from 'resolution_attempt' here if present.",
+      "format": "bullet_list",
+      "max_points": 3
+    },
+    {
+      "key": "doing_wrong",
+      "label": "What You Could Improve",
+      "description": "Communication patterns that created friction, confusion, or distance. Include any metric findings from 'blame_language' here if present. Be specific and reference actual moments.",
+      "format": "bullet_list",
+      "max_points": 3
+    },
+    {
+      "key": "final_suggestion",
+      "label": "Final Suggestion",
+      "description": "One concrete, actionable next step tailored to the user's stated goal and the relationship dynamic observed. Should be specific enough that the user knows exactly what to do or say differently.",
+      "format": "paragraph",
+      "max_points": 1
+    }
+  ],
+
+  "global": {
+    "max_sentences_per_point": 2,
+    "tone": "direct_and_empathetic",
+    "cite_chat_evidence": true
+  }
+}

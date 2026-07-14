@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+
+  "additional_context": {
+    "enabled": true,
+    "content": "This tool is designed to help individuals reflect on their personal and professional conversations. Users are emotionally invested in their chats. Always ground your analysis in specific moments from the conversation — never generalise. Prioritise empathy alongside honesty. The person seeking feedback may be in a vulnerable state."
+  },
+
+  "metrics": [
+    {
+      "key": "emotional_escalation",
+      "description": "Track whether the emotional intensity of the conversation increased, decreased, or remained flat over time. Identify the turning point if one exists. Note who triggered the shift.",
+      "internal_only": true
+    },
+    {
+      "key": "listening_ratio",
+      "description": "Assess whether the user asked questions, acknowledged the other person's points, or primarily pushed their own view. Quantify roughly: did the user show more than 30% curiosity (questions + acknowledgements)?",
+      "internal_only": true
+    },
+    {
+      "key": "blame_language",
+      "description": "Detect instances of blame-oriented language from either party — 'you always', 'you never', 'you made me', 'it's your fault'. Note who used it, how often, and in what context.",
+      "internal_only": false,
+      "expose_in_section": "doing_wrong"
+    },
+    {
+      "key": "resolution_attempt",
+      "description": "Did either party attempt to de-escalate, offer compromise, apologise, or move toward resolution? Note whether it was accepted or ignored.",
+      "internal_only": false,
+      "expose_in_section": "went_well"
+    },
+    {
+      "key": "power_dynamic",
+      "description": "Assess if there is an imbalance in how much each person contributes, initiates, or controls the direction of the conversation. Is one person consistently steering or shutting down topics?",
+      "internal_only": true
+    },
+    {
+      "key": "unresolved_threads",
+      "description": "Identify topics or questions that were raised but never addressed or dropped mid-conversation. These often indicate avoidance or overwhelm.",
+      "internal_only": true
+    }
+  ],
+
+  "prompt_directives": [
+    "Never speculate about mental health conditions, diagnoses, or disorders.",
+    "If the chat contains signs of coercive control, emotional manipulation, or abuse patterns, name this explicitly and compassionately in the final suggestion section.",
+    "Always reference specific messages or patterns from the chat — avoid writing anything that could apply to any conversation.",
+    "If the user's stated goal (from MCQ answers) conflicts with what the chat actually shows, name that tension explicitly rather than glossing over it.",
+    "Do not use the words 'toxic', 'narcissist', or 'gaslighting' unless a pattern is overwhelmingly clear — these terms are often misapplied and can be harmful.",
+    "Be honest even when the finding reflects poorly on the user. Sugar-coating undermines the tool's core value."
+  ]
+}
